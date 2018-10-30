@@ -1,4 +1,4 @@
-##  Histórico da Revisão
+### Histórico da Revisão
 Data	Versão	Descrição	Autor
 1.0			
 
