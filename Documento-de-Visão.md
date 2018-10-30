@@ -2,10 +2,10 @@
 Data	Versão	Descrição	Autor
 1.0			
 
-##1. Objetivo
+## 1. Objetivo
 O propósito deste documento é coletar, analisar e definir as necessidades de alto-nível e características do sistema, focando nas potencialidades requeridas pelos afetados e usuários-alvo, e como estes requisitos foram abordados no sistema. A visão do sistema documenta o ambiente geral de processos desenvolvidos para o sistema, fornecendo a todos os envolvidos uma descrição compreensível deste e suas macro-funcionalidades. O Documento de Visão documenta as necessidades e funcionalidades do sistema
 
-##2. Descrição do Problema
+## 2. Descrição do Problema
 Fornece uma declaração resumida do problema a ser resolvido por este projeto.
 
 O problema de	DESCREVER O PROBLEMA
@@ -13,7 +13,7 @@ afeta	OS INTERESSADOS AFETADOS PELO PROBLEMA
 cujo impacto é	QUAL É O IMPACTO DO PROBLEMA?
 uma boa solução seria	LISTE ALGUNS DOS BENEFÍCIOS CHAVES DESSA SOLUÇÃO
 
-##3. Definição das Partes Interessadas
+## 3. Definição das Partes Interessadas
 ###Cliente
 Nome	Descrição	Responsabilidades
 Nome do tipo da Parte Interessada	Breve descrição da parte interessada	Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc.
