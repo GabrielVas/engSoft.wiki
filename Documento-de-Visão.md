@@ -17,10 +17,10 @@ uma boa solução seria	LISTE ALGUNS DOS BENEFÍCIOS CHAVES DESSA SOLUÇÃO
 ###Cliente
 Nome	Descrição	Responsabilidades
 Nome do tipo da Parte Interessada	Breve descrição da parte interessada	Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc.
-###Time de Desenvolvimento
+### Time de Desenvolvimento
 Nome	Descrição	Responsabilidades
 Nome do tipo da Parte Interessada	Breve descrição da parte interessada	Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc.
-##4. Descrição do Produto
+## 4. Descrição do Produto
 Fornece uma declaração de alto nível resumindo a posição que o produto pretende atingir no mercado. Utilize o modelo abaixo:
 
 Para	CONSUMIDOR FINAL
@@ -30,25 +30,25 @@ O	NOME DO PRODUTO
 Que	DECLARAÇÃO DO BENEFÍCIO CHAVE; ISTO É, COMPARADO AOS OUTROS PRODUTOS, POR QUE SERIA MELHOR COMPRAR ESTE OU DESENVOLVER ESSA SOLUÇÃO?
 Ao contrário	CONCORRENTES NO MERCADO
 Nosso produto	DECLARAÇÃO DO QUE ELE SE DIFERENCIA DOS DEMAIS
-##5. Necessidades e Funcionalidades do Produto
-###1. Descrição da necessidade do usuário 1
+## 5. Necessidades e Funcionalidades do Produto
+### 1. Descrição da necessidade do usuário 1
 Benefício: Critico/Importante/Interessante
 Funcionalidades:
 Descrição/Nome da Funcionalidade do sistema 1.1
 Atores Envolvidos:
 Descrição/Nome da Funcionalidade do sistema 1.2
 Atores Envolvidos:
-###2. Descrição da necessidade do usuário 2
+### 2. Descrição da necessidade do usuário 2
 Benefício: Critico/Importante/Interessante
 Funcionalidades:
 Descrição/Nome da Funcionalidade do sistema 2.1
 Atores Envolvidos:
 Descrição/Nome da Funcionalidade do sistema 2.2
 Atores Envolvidos:
-##6. Proposta de Solução Tecnológica Escolhida
+## 6. Proposta de Solução Tecnológica Escolhida
 Fornece uma declaração de alto nível sobre as tecnologias envolvidas no projeto, incluindo Hardware, Software, Rede, etc.
 
-##7. Restrições
+## 7. Restrições
 Relacionar os fatores que afetam a perfeita implementação das características propostas para o sistema, descrevendo premissas assumidas; restrições à modelagem, implantação e operacionalização do sistema; e dependências que estes fatores geram em relação ao desenvolvimento do aplicativo, explicitando os riscos e impactos envolvidos.
 Exemplos de Restrições:
 Funcionais/Negócio - Relacionar as restrições funcionais do sistema. (Ex.: “O sistema não deve permitir a visualização dos dados cadastrais do cliente, caso a declaração esteja cancelada, ou o usuário não pertença à unidade de arquivamento dos fornecedores.”)
